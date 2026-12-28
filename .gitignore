@@ -1,0 +1,9 @@
+# Defense in depth; personal data must be stored outside this repository.
+private/
+personal/
+fit-local/
+personalized/
+local-fit/
+.env
+.env.*
+__pycache__/
